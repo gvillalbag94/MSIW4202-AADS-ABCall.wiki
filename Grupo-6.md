@@ -8,6 +8,8 @@
 
 # Semana 1: Historias de usuario de arquitectura.
 
+## [Backlog](https://github.com/users/gvillalbag94/projects/1/views/1)
+
 ### Historias de usuario
 
 | Código | Nombre | Descripción |
@@ -25,6 +27,10 @@
 
 
 # Semana 2: Historias de usuario de disponibilidad.
+
+## [Backlog](https://github.com/users/gvillalbag94/projects/1/views/8)
+
+### Historias de usuario
 
 | Código | Nombre | Descripción |
 |-------------------|----------------------|----------------------|
